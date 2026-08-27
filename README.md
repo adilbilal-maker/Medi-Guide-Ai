@@ -1,5 +1,5 @@
 # 🏥 MediGuide AI
-
+# Link: https://mediguide-clinical-ai.streamlit.app/
 ## AI-Powered Medical Symptom Assessment and Patient Guidance Assistant
 
 > **⚠️ IMPORTANT:** This is an **educational AI prototype** only. It is **NOT** a medical device, not a replacement for a licensed doctor, and must **never** be used for real diagnosis or treatment. Always consult a qualified healthcare professional.
